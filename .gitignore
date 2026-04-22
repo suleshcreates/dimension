@@ -1,0 +1,41 @@
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.swp
+*.sw?
+
+# Root Python environments
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# API artifacts
+api/venv/
+api/__pycache__/
+api/output/
+api/.env
+api/*.glb
+
+# Frontend artifacts
+image-to-3d/node_modules/
+image-to-3d/dist/
+image-to-3d/dist-ssr/
+image-to-3d/.vite/
+image-to-3d/.env
+image-to-3d/.env.local
+image-to-3d/.env.*.local
+image-to-3d/.git.frontend-backup/
+TripoSR/TripoSR/.git.triposr-backup/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

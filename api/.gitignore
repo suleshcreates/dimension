@@ -1,0 +1,7 @@
+# Git ignore for api
+__pycache__/
+*.pyc
+venv/
+.env
+output/
+*.glb
